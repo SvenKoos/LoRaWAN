@@ -10,7 +10,7 @@ LoRaWAN implementation with temperature, humidity, and CO2 sensor / display base
 6. extend the code on T-Echo Lite about LoRaWAN implementation (device activation, measurement upload) ==> achieved
 7. Connect an IoT data dashboard to the data in TTN (with Datacake) ==> achieved
 8. implement sleep mode with RAM retention for nRF52 ==> achieved
-9. complete the sensor set to full air quality monitoring ==> started
+9. complete the sensor set to full air quality monitoring ==> stopped
 
 ## 1. Connect sensor to T-Echo
 - connect SHT31 to T-Echo Lite using the following pins
@@ -154,4 +154,5 @@ function Decoder(bytes, port) {
   - introduce automatic detection of supported sensor types
   - add CO2 concentration to CayenneLLP payload
 - adapt the Datacake configuration (fields, decoder)
+- result: tested SCD40, 41, 30 - working with T-Echo Light; IEC bus scanner is already blocking the device
   
